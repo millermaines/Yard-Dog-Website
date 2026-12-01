@@ -191,6 +191,24 @@
    "status": "submitted 2026-11-28; pending Google review",
    "gallery": "not uploaded: the Photos gallery step was blocked by the session's permission check on 2026-11-28",
    "note": "Photos uploaded from the session outputs folder: folder access to ~/Downloads was denied."
+  },
+  {
+   "date": "2026-12-01",
+   "project": "flagstone-walkway-kilgore-tx",
+   "photos": [
+    "DSC03953.jpg",
+    "DSC03568.jpg",
+    "DSC03840.jpg",
+    "DSC03698.jpg",
+    "DSC03747.jpg",
+    "DSC03914.jpg"
+   ],
+   "photos_source": "Drive originals from the cameraman (job photo folder)",
+   "text": "Finished flagstone walkway with azalea beds in Kilgore, TX.\n\nThis 90-foot path now runs from the house all the way to the back porch. Here's how our crew put it together.\n\nA track loader brought in crushed limestone for the base, and the crew raked it out and ran a plate compactor over it until it was solid. Chopped stone borders were shaped and mortared in by hand along both edges. Flagstone was fit between the borders one piece at a time. Along the way we planted six azaleas in two new beds and set path lights on both sides, wired back to the porch.\n\nSee the video and every photo from this job on our site.",
+   "url": "https://www.yarddoglandscapes.com/our-work/flagstone-walkway-kilgore-tx?utm_source=google&utm_medium=organic&utm_campaign=gbp_post",
+   "status": "submitted 2026-12-01; pending Google review (repeat project: every job has been posted; this one was posted longest ago)",
+   "gallery": "not uploaded: the Photos gallery step was blocked by the session's permission check on 2026-12-01",
+   "note": "~/Downloads folder access was denied, so the photos were uploaded straight from the session outputs folder (that worked)"
   }
  ]
 }

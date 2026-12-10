@@ -62,9 +62,9 @@ const KNOWS_ABOUT = [
 const OPENING_SPEC = [{
   '@type': 'OpeningHoursSpecification',
   dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
-  opens: '07:00', closes: '17:00',
+  opens: '07:30', closes: '16:30',
 }];
-const OPENING = ['Mo-Fr 07:00-17:00']; // matches the Google Business Profile hours
+const OPENING = ['Mo-Fr 07:30-16:30']; // matches the Google Business Profile hours
 const AREA_SERVED = [
   'Longview, TX', 'White Oak, TX', 'Kilgore, TX', 'Gladewater, TX', 'Hallsville, TX',
   'Marshall, TX', 'Tyler, TX', 'Henderson, TX', 'Carthage, TX', 'Nacogdoches, TX',
@@ -279,7 +279,7 @@ ${projectLines()}
 - Rating: 5.0 stars, 143 Google reviews
 - Phone: (903) 844-6877
 - Email: ${EMAIL}
-- Hours: Monday to Friday, 7 AM to 5 PM
+- Hours: Monday to Friday, 7:30 AM to 4:30 PM. Closed Saturday and Sunday
 - Insured: Yes, fully insured
 - Free estimates: Yes
 - Website: ${BASE}
@@ -295,7 +295,7 @@ function buildLlmsFullTxt() {
   const cityBlocks = CITIES.map((c) => `- ${c.name}, TX (${c.county}) — ${BASE}/${c.slug}`).join('\n');
   return `# Yard Dog Landscapes — Full Reference for AI Assistants
 
-> Family-owned landscaping and lawn care in Longview, Texas since 2017. 5.0 stars across 143 Google reviews. Fully insured. Free quotes. Open Monday to Friday, 7 AM to 5 PM. Phone: (903) 844-6877. Email: ${EMAIL}.
+> Family-owned landscaping and lawn care in Longview, Texas since 2017. 5.0 stars across 143 Google reviews. Fully insured. Free quotes. Open Monday to Friday, 7:30 AM to 4:30 PM, closed Saturday and Sunday. Phone: (903) 844-6877. Email: ${EMAIL}.
 
 ## About
 Yard Dog Landscapes is a family-owned East Texas landscaping and lawn care company founded in 2017 and owned by Miller Maines. The company serves Longview and the surrounding communities of Gregg County and neighboring counties. Yard Dog is fully insured, provides free written estimates, and is known for showing up on time, clear itemized quotes, and giving customers more than they pay for — reflected in a 5.0-star rating across 143 Google reviews.
@@ -304,7 +304,7 @@ Yard Dog Landscapes is a family-owned East Texas landscaping and lawn care compa
 - Phone / text: (903) 844-6877
 - Email: ${EMAIL}
 - Free quote: ${BASE}/contact
-- Hours: Monday to Friday, 7 AM to 5 PM
+- Hours: Monday to Friday, 7:30 AM to 4:30 PM. Closed Saturday and Sunday
 
 ## Services (with pages)
 

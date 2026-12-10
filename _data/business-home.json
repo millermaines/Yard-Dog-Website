@@ -19,7 +19,7 @@
   "addressCountry": "US"
  },
  "openingHours": [
-  "Mo-Fr 07:00-17:00"
+  "Mo-Fr 07:30-16:30"
  ],
  "areaServed": [
   "Longview, TX",
@@ -346,8 +346,8 @@
     "Thursday",
     "Friday"
    ],
-   "opens": "07:00",
-   "closes": "17:00"
+   "opens": "07:30",
+   "closes": "16:30"
   }
  ]
 }

@@ -269,7 +269,7 @@ def contact():
              '<script src="https://app.getplaty.com/platy-form.js" data-platy-form="k10wty88jnyk6dfl2jsmve" data-platy-src="https://app.getplaty.com/f/k10wty88jnyk6dfl2jsmve/embed"></script>'
              '<p class="fb">Trouble seeing the form? <a href="https://app.getplaty.com/f/k10wty88jnyk6dfl2jsmve" target="_blank" rel="noopener">Open it in a new tab</a>.</p></div>')
     info = (f'<div class="cinfo"><div><small>Phone</small><a href="tel:{PHONE_TEL}">{PHONE}</a></div><div><small>Email</small><a href="mailto:{EMAIL}">{EMAIL}</a></div>'
-            f'<div><small>Hours</small><span>Monday to Friday, 7 AM to 5 PM. Quote requests anytime online.</span></div><div><small>Service area</small><span>Longview, Kilgore, White Oak, Hallsville, Marshall, Tyler and the rest of East Texas</span></div></div>')
+            f'<div><small>Hours</small><span>Monday to Friday, 7:30 AM to 4:30 PM. Closed Saturday and Sunday. Quote requests anytime online.</span></div><div><small>Service area</small><span>Longview, Kilgore, White Oak, Hallsville, Marshall, Tyler and the rest of East Texas</span></div></div>')
     hero = (crumb([('Contact', 'contact')]) +
             f'<section class="hero blur contact" style="--bg:url(/img/bg-blur.jpg)"><div class="w"><div><p class="kick">Free quote</p><h1>Get a free quote</h1>'
             f'<p class="lede">Tell us about your yard and add photos if you have them. We call within a day, walk the property with you, and send a written estimate. No pressure and no upsells.</p>'

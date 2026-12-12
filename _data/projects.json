@@ -12,15 +12,15 @@
    "hardscaping",
    "sod-installation"
   ],
-  "title": "Concrete porch extension & irrigation install",
-  "h1": "Concrete Porch Extension and Irrigation Install in Gilmer, TX",
-  "seo_title": "Porch Extension & Irrigation Install in Gilmer, TX | Yard Dog",
-  "meta": "Our crew in Gilmer, TX: forming and pouring a concrete extension onto a front porch and trenching in new irrigation lines and valves. Photos from the build.",
-  "summary": "A Gilmer job in progress: a concrete extension poured onto the front porch and a new irrigation system trenched in across the yard, with sod to follow.",
+  "title": "Concrete porch extension, irrigation & sod",
+  "h1": "Concrete Porch Extension, Irrigation and Sod in Gilmer, TX",
+  "seo_title": "Porch Extension, Irrigation & Sod in Gilmer, TX | Yard Dog",
+  "meta": "Our crew in Gilmer, TX: a concrete porch extension, new irrigation lines and valves, then topsoil and sod over the yard. Photos and video from the build.",
+  "summary": "A Gilmer job in progress: a concrete extension poured onto the front porch, a new irrigation system trenched in across the yard, then topsoil spread and sod laid over the lines.",
   "q": "What is Yard Dog building in Gilmer, TX?",
   "intro": [
    "At this Gilmer home our crew is doing three things on one job: extending the front porch with new concrete, putting in an irrigation system, and laying sod once the lines are in.",
-   "These photos were taken during the build. On the porch, the crew set wood forms on a gravel base, mixed the concrete on site and screeded it level with the existing slab. Out in the yard they trenched for the irrigation lines, ran the PVC pipe and set the valves in a valve box. Irrigation installs are done under a Texas Licensed Irrigator (TCEQ LI0006657). We will add photos of the finished porch and lawn when the job wraps up."
+   "These photos and the video were taken during the build. On the porch, the crew set wood forms on a gravel base, mixed the concrete on site and screeded it level with the existing slab. Out in the yard they trenched for the irrigation lines, ran the PVC pipe and set the valves in a valve box. Irrigation installs are done under a Texas Licensed Irrigator (TCEQ LI0006657). In early December a track loader spread topsoil over the yard, the crew raked it out, and pallets of sod came in to be laid by hand. We will add photos of the finished porch and lawn when the job wraps up."
   ],
   "steps_h": "How the build is going",
   "steps": [
@@ -43,6 +43,18 @@
    [
     "Run pipe and set valves",
     "PVC pipe was laid and glued in the trenches and the zone valves were set in a valve box."
+   ],
+   [
+    "Spread topsoil",
+    "A track loader brought in topsoil and spread it across the yard over the new irrigation lines."
+   ],
+   [
+    "Rake it out",
+    "The crew raked the topsoil smooth with landscape rakes so the sod has an even bed."
+   ],
+   [
+    "Lay the sod",
+    "Pallets of sod were set out on the yard and the crew carried the rolls out and laid them by hand."
    ]
   ],
   "details": [
@@ -60,7 +72,7 @@
    ],
    [
     "Shown so far",
-    "Porch forms and pour, irrigation trenching, pipe and valves"
+    "Porch forms and pour, irrigation trenching, pipe and valves, topsoil and sod going down"
    ]
   ],
   "faq": [
@@ -95,8 +107,63 @@
     "gilmer-tx"
    ]
   ],
-  "videos": [],
+  "videos": [
+   {
+    "src": "v1207-porch-irrig",
+    "file": "porch-extension-irrigation-gilmer-tx-build",
+    "kind": "build",
+    "date": "2026-12-07",
+    "poster_t": 15,
+    "title": "Pouring a porch extension and trenching in irrigation in Gilmer, TX",
+    "desc": "The crew forms and pours the concrete porch extension, then trenches the yard, glues up the valve manifold and lays PVC irrigation line.",
+    "drive_id": "1F533ibc9ihrsMR-f0LgKp247QTwKAj82",
+    "duration": 42.5,
+    "w": 720,
+    "h": 1280,
+    "bytes": 7346711
+   }
+  ],
   "photos": [
+   {
+    "src": "DSC05793.jpg",
+    "cap": "Carrying a roll of sod out over the new topsoil",
+    "kind": "in-progress",
+    "services": [
+     "sod-installation"
+    ]
+   },
+   {
+    "src": "DSC05810.jpg",
+    "cap": "Crew laying sod rolls off the wheelbarrow",
+    "kind": "in-progress",
+    "services": [
+     "sod-installation"
+    ]
+   },
+   {
+    "src": "DSC05759.jpg",
+    "cap": "Raking out topsoil beside a pallet of sod",
+    "kind": "in-progress",
+    "services": [
+     "sod-installation"
+    ]
+   },
+   {
+    "src": "DSC05698.jpg",
+    "cap": "Track loader dumping topsoil along the edge of the yard",
+    "kind": "in-progress",
+    "services": [
+     "sod-installation"
+    ]
+   },
+   {
+    "src": "DSC05657.jpg",
+    "cap": "Spreading topsoil across the yard with the track loader",
+    "kind": "in-progress",
+    "services": [
+     "sod-installation"
+    ]
+   },
    {
     "src": "DSC05446.jpg",
     "cap": "Pouring concrete from the mixer into the porch extension forms",
@@ -237,7 +304,8 @@
   ],
   "drive": {
    "photo_folders": [
-    "1_AVxoqNiJnHqWUpvpVOPoChjEcqYCgV1"
+    "1_AVxoqNiJnHqWUpvpVOPoChjEcqYCgV1",
+    "16TnKbcHpbbYU1U9SR4flS8eSRgaUHhix"
    ]
   }
  },

@@ -1,5 +1,130 @@
 [
  {
+  "key": "p:porchirr:DSC05793.jpg",
+  "file": "porch-extension-irrigation-gilmer-tx-18.webp",
+  "w": 1280,
+  "h": 1600,
+  "gw": 656,
+  "gh": 820,
+  "tw": 480,
+  "th": 600,
+  "mw": 800,
+  "mh": 1000,
+  "caption": "Carrying a roll of sod out over the new topsoil",
+  "place": "Gilmer, TX",
+  "town": "gilmer-tx",
+  "job": "porchirr",
+  "title": "Concrete porch extension, irrigation & sod",
+  "date": "2026-12",
+  "kind": "in-progress",
+  "services": [
+   "sod-installation"
+  ],
+  "group": "sod",
+  "alt": "Carrying a roll of sod out over the new topsoil, Gilmer, TX",
+  "project": "porch-extension-irrigation-gilmer-tx"
+ },
+ {
+  "key": "p:porchirr:DSC05810.jpg",
+  "file": "porch-extension-irrigation-gilmer-tx-19.webp",
+  "w": 1280,
+  "h": 1600,
+  "gw": 656,
+  "gh": 820,
+  "tw": 480,
+  "th": 600,
+  "mw": 800,
+  "mh": 1000,
+  "caption": "Crew laying sod rolls off the wheelbarrow",
+  "place": "Gilmer, TX",
+  "town": "gilmer-tx",
+  "job": "porchirr",
+  "title": "Concrete porch extension, irrigation & sod",
+  "date": "2026-12",
+  "kind": "in-progress",
+  "services": [
+   "sod-installation"
+  ],
+  "group": "sod",
+  "alt": "Crew laying sod rolls off the wheelbarrow, Gilmer, TX",
+  "project": "porch-extension-irrigation-gilmer-tx"
+ },
+ {
+  "key": "p:porchirr:DSC05759.jpg",
+  "file": "porch-extension-irrigation-gilmer-tx-20.webp",
+  "w": 1280,
+  "h": 1600,
+  "gw": 656,
+  "gh": 820,
+  "tw": 480,
+  "th": 600,
+  "mw": 800,
+  "mh": 1000,
+  "caption": "Raking out topsoil beside a pallet of sod",
+  "place": "Gilmer, TX",
+  "town": "gilmer-tx",
+  "job": "porchirr",
+  "title": "Concrete porch extension, irrigation & sod",
+  "date": "2026-12",
+  "kind": "in-progress",
+  "services": [
+   "sod-installation"
+  ],
+  "group": "sod",
+  "alt": "Raking out topsoil beside a pallet of sod, Gilmer, TX",
+  "project": "porch-extension-irrigation-gilmer-tx"
+ },
+ {
+  "key": "p:porchirr:DSC05698.jpg",
+  "file": "porch-extension-irrigation-gilmer-tx-21.webp",
+  "w": 1280,
+  "h": 1600,
+  "gw": 656,
+  "gh": 820,
+  "tw": 480,
+  "th": 600,
+  "mw": 800,
+  "mh": 1000,
+  "caption": "Track loader dumping topsoil along the edge of the yard",
+  "place": "Gilmer, TX",
+  "town": "gilmer-tx",
+  "job": "porchirr",
+  "title": "Concrete porch extension, irrigation & sod",
+  "date": "2026-12",
+  "kind": "in-progress",
+  "services": [
+   "sod-installation"
+  ],
+  "group": "sod",
+  "alt": "Track loader dumping topsoil along the edge of the yard, Gilmer, TX",
+  "project": "porch-extension-irrigation-gilmer-tx"
+ },
+ {
+  "key": "p:porchirr:DSC05657.jpg",
+  "file": "porch-extension-irrigation-gilmer-tx-22.webp",
+  "w": 1280,
+  "h": 1600,
+  "gw": 656,
+  "gh": 820,
+  "tw": 480,
+  "th": 600,
+  "mw": 800,
+  "mh": 1000,
+  "caption": "Spreading topsoil across the yard with the track loader",
+  "place": "Gilmer, TX",
+  "town": "gilmer-tx",
+  "job": "porchirr",
+  "title": "Concrete porch extension, irrigation & sod",
+  "date": "2026-12",
+  "kind": "in-progress",
+  "services": [
+   "sod-installation"
+  ],
+  "group": "sod",
+  "alt": "Spreading topsoil across the yard with the track loader, Gilmer, TX",
+  "project": "porch-extension-irrigation-gilmer-tx"
+ },
+ {
   "key": "p:porchirr:DSC05446.jpg",
   "file": "porch-extension-irrigation-gilmer-tx-01.webp",
   "w": 1280,
@@ -14,7 +139,7 @@
   "place": "Gilmer, TX",
   "town": "gilmer-tx",
   "job": "porchirr",
-  "title": "Concrete porch extension & irrigation install",
+  "title": "Concrete porch extension, irrigation & sod",
   "date": "2026-12",
   "kind": "in-progress",
   "services": [
@@ -39,7 +164,7 @@
   "place": "Gilmer, TX",
   "town": "gilmer-tx",
   "job": "porchirr",
-  "title": "Concrete porch extension & irrigation install",
+  "title": "Concrete porch extension, irrigation & sod",
   "date": "2026-12",
   "kind": "in-progress",
   "services": [
@@ -64,7 +189,7 @@
   "place": "Gilmer, TX",
   "town": "gilmer-tx",
   "job": "porchirr",
-  "title": "Concrete porch extension & irrigation install",
+  "title": "Concrete porch extension, irrigation & sod",
   "date": "2026-12",
   "kind": "in-progress",
   "services": [
@@ -89,7 +214,7 @@
   "place": "Gilmer, TX",
   "town": "gilmer-tx",
   "job": "porchirr",
-  "title": "Concrete porch extension & irrigation install",
+  "title": "Concrete porch extension, irrigation & sod",
   "date": "2026-12",
   "kind": "in-progress",
   "services": [
@@ -114,7 +239,7 @@
   "place": "Gilmer, TX",
   "town": "gilmer-tx",
   "job": "porchirr",
-  "title": "Concrete porch extension & irrigation install",
+  "title": "Concrete porch extension, irrigation & sod",
   "date": "2026-12",
   "kind": "in-progress",
   "services": [
@@ -139,7 +264,7 @@
   "place": "Gilmer, TX",
   "town": "gilmer-tx",
   "job": "porchirr",
-  "title": "Concrete porch extension & irrigation install",
+  "title": "Concrete porch extension, irrigation & sod",
   "date": "2026-12",
   "kind": "in-progress",
   "services": [
@@ -165,7 +290,7 @@
   "place": "Gilmer, TX",
   "town": "gilmer-tx",
   "job": "porchirr",
-  "title": "Concrete porch extension & irrigation install",
+  "title": "Concrete porch extension, irrigation & sod",
   "date": "2026-12",
   "kind": "in-progress",
   "services": [
@@ -190,7 +315,7 @@
   "place": "Gilmer, TX",
   "town": "gilmer-tx",
   "job": "porchirr",
-  "title": "Concrete porch extension & irrigation install",
+  "title": "Concrete porch extension, irrigation & sod",
   "date": "2026-12",
   "kind": "in-progress",
   "services": [
@@ -215,7 +340,7 @@
   "place": "Gilmer, TX",
   "town": "gilmer-tx",
   "job": "porchirr",
-  "title": "Concrete porch extension & irrigation install",
+  "title": "Concrete porch extension, irrigation & sod",
   "date": "2026-12",
   "kind": "in-progress",
   "services": [
@@ -240,7 +365,7 @@
   "place": "Gilmer, TX",
   "town": "gilmer-tx",
   "job": "porchirr",
-  "title": "Concrete porch extension & irrigation install",
+  "title": "Concrete porch extension, irrigation & sod",
   "date": "2026-12",
   "kind": "in-progress",
   "services": [
@@ -265,7 +390,7 @@
   "place": "Gilmer, TX",
   "town": "gilmer-tx",
   "job": "porchirr",
-  "title": "Concrete porch extension & irrigation install",
+  "title": "Concrete porch extension, irrigation & sod",
   "date": "2026-12",
   "kind": "in-progress",
   "services": [
@@ -290,7 +415,7 @@
   "place": "Gilmer, TX",
   "town": "gilmer-tx",
   "job": "porchirr",
-  "title": "Concrete porch extension & irrigation install",
+  "title": "Concrete porch extension, irrigation & sod",
   "date": "2026-12",
   "kind": "in-progress",
   "services": [
@@ -315,7 +440,7 @@
   "place": "Gilmer, TX",
   "town": "gilmer-tx",
   "job": "porchirr",
-  "title": "Concrete porch extension & irrigation install",
+  "title": "Concrete porch extension, irrigation & sod",
   "date": "2026-12",
   "kind": "in-progress",
   "services": [
@@ -340,7 +465,7 @@
   "place": "Gilmer, TX",
   "town": "gilmer-tx",
   "job": "porchirr",
-  "title": "Concrete porch extension & irrigation install",
+  "title": "Concrete porch extension, irrigation & sod",
   "date": "2026-12",
   "kind": "in-progress",
   "services": [
@@ -365,7 +490,7 @@
   "place": "Gilmer, TX",
   "town": "gilmer-tx",
   "job": "porchirr",
-  "title": "Concrete porch extension & irrigation install",
+  "title": "Concrete porch extension, irrigation & sod",
   "date": "2026-12",
   "kind": "in-progress",
   "services": [
@@ -390,7 +515,7 @@
   "place": "Gilmer, TX",
   "town": "gilmer-tx",
   "job": "porchirr",
-  "title": "Concrete porch extension & irrigation install",
+  "title": "Concrete porch extension, irrigation & sod",
   "date": "2026-12",
   "kind": "in-progress",
   "services": [
@@ -415,7 +540,7 @@
   "place": "Gilmer, TX",
   "town": "gilmer-tx",
   "job": "porchirr",
-  "title": "Concrete porch extension & irrigation install",
+  "title": "Concrete porch extension, irrigation & sod",
   "date": "2026-12",
   "kind": "in-progress",
   "services": [

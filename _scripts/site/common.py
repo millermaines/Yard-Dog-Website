@@ -6,8 +6,8 @@ ROOT = os.path.abspath(os.path.join(HERE, '..', '..'))
 DATA = os.path.join(ROOT, '_data')
 BASE = 'https://www.yarddoglandscapes.com'
 BIZ_ID = BASE + '/#business'
-PHONE_TEL = '+19038446877'
-PHONE = '(903) 844-6877'
+PHONE_TEL = '+19035225291'
+PHONE = '(903) 522-5291'
 EMAIL = 'info@yarddoglandscapes.com'
 GA_ID = 'G-3WN8YFJRKC'
 GBP = 'https://www.google.com/maps?cid=3450977957239277557'
@@ -176,7 +176,7 @@ def business_node(path='business.json'):
     d['areaServed'] = [f"{TOWNS[t]['name']}, TX" for t in TOWN_ORDER]
     d['hasMap'] = GBP
     d['slogan'] = 'Sit. Stay. Perfect Landscape.'
-    d['telephone'] = '+1-903-844-6877'
+    d['telephone'] = '+1-903-522-5291'
     return d
 
 def crumbs_ld(pairs):

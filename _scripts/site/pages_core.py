@@ -279,14 +279,14 @@ def contact():
            '<div><h3>We walk it together</h3><p>We meet at the property, listen to what you want and measure what matters.</p></div>'
            '<div><h3>You get it in writing</h3><p>An itemized estimate, usually within a day. Take your time deciding.</p></div></div></div></section>')
     body = hero + nxt + f'<section class="sec stone"><div class="w"><div class="head"><div><h2 class="h2">Neighbors who called</h2></div>{GBADGE}</div>{revs(["travis", "anna", "staci"])}</div></section>'
-    desc = 'Request a free lawn care, landscaping or patio quote in Longview and East Texas. We call within a day, walk the property and send a written estimate. (903) 844-6877.'
+    desc = 'Request a free lawn care, landscaping or patio quote in Longview and East Texas. We call within a day, walk the property and send a written estimate. (903) 522-5291.'
     cp = webpage_ld('contact', 'Get a free quote', desc, kind='ContactPage')
     page('contact', 'Contact Us: Free Landscaping Quote in Longview, TX | Yard Dog Landscapes', desc, body, [business_node(), cp, crumbs_ld([('Contact', 'contact')])])
 
 # ======================================================================= careers (form markup and script kept exactly)
 def careers():
     s = open(os.path.join(SRC, 'careers.html')).read()
-    form = re.search(r'(?s)<form id="careersForm".*?</form>', s).group(0).replace('placeholder="(903) 844-6877"', 'placeholder="(903) 555-0123"')
+    form = re.search(r'(?s)<form id="careersForm".*?</form>', s).group(0).replace('placeholder="(903) 522-5291"', 'placeholder="(903) 555-0123"')
     status = re.search(r'(?s)<div[^>]*id="applyStatus".*?</div>\s*</div>', s)
     status = status.group(0) if status else '<div id="applyStatus" class="apply-status" hidden><div class="apply-status-inner"></div></div>'
     scripts = re.findall(r'(?s)<script>(.*?)</script>', s)

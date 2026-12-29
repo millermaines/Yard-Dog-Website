@@ -296,7 +296,7 @@ function introParagraphs(service, city) {
   } else {
     p2 = `${cd} sits in the heart of East Texas, where hot summers, clay-heavy soil, and stretches of heavy spring rain shape what your yard actually needs. ${service.seasonText} Yard Dog Landscapes ${cd} clients get a service plan tuned to the local climate — not a one-size-fits-all script — because East Texas ${sLow} only works when the schedule and the methods match the ground.`;
   }
-  const p3 = `From routine ${sLow} to bigger seasonal projects, our crew handles ${cd} properties of every size. We also serve nearby ${nb[0]}, ${nb[1]}, and ${nb[2]}, plus the rest of ${ct}. Call (903) 844-6877 or request a free quote online — we walk every property in person before we send a price.`;
+  const p3 = `From routine ${sLow} to bigger seasonal projects, our crew handles ${cd} properties of every size. We also serve nearby ${nb[0]}, ${nb[1]}, and ${nb[2]}, plus the rest of ${ct}. Call (903) 522-5291 or request a free quote online — we walk every property in person before we send a price.`;
   return [p1, p2, p3];
 }
 
@@ -316,7 +316,7 @@ function faqs(service, city) {
     },
     {
       q: `What areas near ${cd} do you serve?`,
-      a: `Yard Dog Landscapes serves ${cd}, plus nearby ${nb[0]}, ${nb[1]}, ${nb[2]}, and surrounding ${ct} communities. If you're not sure whether you're in our service area, give us a call at (903) 844-6877 — we cover most of East Texas.`,
+      a: `Yard Dog Landscapes serves ${cd}, plus nearby ${nb[0]}, ${nb[1]}, ${nb[2]}, and surrounding ${ct} communities. If you're not sure whether you're in our service area, give us a call at (903) 522-5291 — we cover most of East Texas.`,
     },
   ];
   // Close-ring pages get a 4th local-proof FAQ (neighborhoods + the 5.0 review moat).
@@ -444,7 +444,7 @@ function footer() {
         <div class="footer-col">
           <h4>Contact</h4>
           <div class="footer-contact">
-            <div class="ftc-line"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92V21a1 1 0 0 1-1.1 1A19 19 0 0 1 2 4.1 1 1 0 0 1 3 3h4.09a1 1 0 0 1 1 .75l1 4a1 1 0 0 1-.27 1L7.21 10.21a16 16 0 0 0 6.58 6.58l1.45-1.61a1 1 0 0 1 1-.27l4 1a1 1 0 0 1 .76 1z"/></svg><a href="tel:+19038446877">(903) 844-6877</a></div>
+            <div class="ftc-line"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92V21a1 1 0 0 1-1.1 1A19 19 0 0 1 2 4.1 1 1 0 0 1 3 3h4.09a1 1 0 0 1 1 .75l1 4a1 1 0 0 1-.27 1L7.21 10.21a16 16 0 0 0 6.58 6.58l1.45-1.61a1 1 0 0 1 1-.27l4 1a1 1 0 0 1 .76 1z"/></svg><a href="tel:+19035225291">(903) 522-5291</a></div>
             <div class="ftc-line"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><a href="mailto:info@yarddoglandscapes.com">info@yarddoglandscapes.com</a></div>
             <div class="ftc-line"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg><span>Longview, TX</span></div>
             <div class="ftc-line"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><span>Open 24 Hours</span></div>
@@ -535,7 +535,7 @@ function page(service, city, cityIndex, serviceIndex) {
   const photos = pickPhotos(service, cityIndex);
 
   const title = `${sDispEsc} in ${cd}, TX | Yard Dog Landscapes`;
-  const description = `Looking for professional ${sLow} in ${cd}, TX? Yard Dog Landscapes serves ${cd} and surrounding East Texas communities. Call (903) 844-6877 for a free quote.`;
+  const description = `Looking for professional ${sLow} in ${cd}, TX? Yard Dog Landscapes serves ${cd} and surrounding East Texas communities. Call (903) 522-5291 for a free quote.`;
   const ogDesc = `Family-owned ${sLow} in ${cd}, TX from Yard Dog Landscapes. Serving ${cd} and East Texas since 2017.`;
 
   // -- JSON-LD: Service + FAQPage + BreadcrumbList --
@@ -549,7 +549,7 @@ function page(service, city, cityIndex, serviceIndex) {
       '@id': BIZ_ID,
       name: 'Yard Dog Landscapes',
       image: LOGO,
-      telephone: '+1-903-844-6877',
+      telephone: '+1-903-522-5291',
       email: 'info@yarddoglandscapes.com',
       url: BASE,
       address: {
@@ -789,9 +789,9 @@ ${alsoChips}
     <section class="section bg-dark">
       <div class="container cta-banner">
         <h2>Ready for professional ${sLow} in ${cd}, TX?</h2>
-        <p>Call (903) 844-6877 or request a free quote online.</p>
+        <p>Call (903) 522-5291 or request a free quote online.</p>
         <div class="btns">
-          <span class="cta-mark cta-mark--cream">${CTA_MARK_SVG}<a class="btn btn-outline" href="tel:+19038446877">Call Now</a></span>
+          <span class="cta-mark cta-mark--cream">${CTA_MARK_SVG}<a class="btn btn-outline" href="tel:+19035225291">Call Now</a></span>
           <span class="cta-mark cta-mark--cream">${CTA_MARK_SVG}<a class="btn btn-primary" href="contact">Get a Free Quote</a></span>
         </div>
       </div>

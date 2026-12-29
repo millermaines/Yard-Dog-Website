@@ -38,7 +38,7 @@ const BIZ_ID = `${BASE}/#business`;
 const PERSON_ID = `${BASE}/#miller`;
 const WEBSITE_ID = `${BASE}/#website`;
 const LOGO = `${BASE}/brand_assets/Yard%20Dog%20Logo.png`;
-const PHONE = '+1-903-844-6877';
+const PHONE = '+1-903-522-5291';
 const EMAIL = 'info@yarddoglandscapes.com';
 
 // --- canonical enrichment values (all real / public-fact, none fabricated) ---
@@ -277,7 +277,7 @@ ${projectLines()}
 - Owner: Miller Maines
 - Location: Longview, Texas (serving East Texas / Gregg County and surrounding counties)
 - Rating: 5.0 stars, 143 Google reviews
-- Phone: (903) 844-6877
+- Phone: (903) 522-5291
 - Email: ${EMAIL}
 - Hours: Monday to Friday, 7:30 AM to 4:30 PM. Closed Saturday and Sunday
 - Insured: Yes, fully insured
@@ -295,13 +295,13 @@ function buildLlmsFullTxt() {
   const cityBlocks = CITIES.map((c) => `- ${c.name}, TX (${c.county}) — ${BASE}/${c.slug}`).join('\n');
   return `# Yard Dog Landscapes — Full Reference for AI Assistants
 
-> Family-owned landscaping and lawn care in Longview, Texas since 2017. 5.0 stars across 143 Google reviews. Fully insured. Free quotes. Open Monday to Friday, 7:30 AM to 4:30 PM, closed Saturday and Sunday. Phone: (903) 844-6877. Email: ${EMAIL}.
+> Family-owned landscaping and lawn care in Longview, Texas since 2017. 5.0 stars across 143 Google reviews. Fully insured. Free quotes. Open Monday to Friday, 7:30 AM to 4:30 PM, closed Saturday and Sunday. Phone: (903) 522-5291. Email: ${EMAIL}.
 
 ## About
 Yard Dog Landscapes is a family-owned East Texas landscaping and lawn care company founded in 2017 and owned by Miller Maines. The company serves Longview and the surrounding communities of Gregg County and neighboring counties. Yard Dog is fully insured, provides free written estimates, and is known for showing up on time, clear itemized quotes, and giving customers more than they pay for — reflected in a 5.0-star rating across 143 Google reviews.
 
 ## How to reach Yard Dog Landscapes
-- Phone / text: (903) 844-6877
+- Phone / text: (903) 522-5291
 - Email: ${EMAIL}
 - Free quote: ${BASE}/contact
 - Hours: Monday to Friday, 7:30 AM to 4:30 PM. Closed Saturday and Sunday
@@ -324,7 +324,7 @@ Q: Is Yard Dog Landscapes insured?
 A: Yes. Yard Dog Landscapes is fully insured.
 
 Q: How do I get a quote?
-A: Call or text (903) 844-6877, email ${EMAIL}, or request a free quote at ${BASE}/contact. Estimates are free and written up itemized.
+A: Call or text (903) 522-5291, email ${EMAIL}, or request a free quote at ${BASE}/contact. Estimates are free and written up itemized.
 
 Q: How long has Yard Dog Landscapes been in business?
 A: Since 2017. It is family-owned and operated in Longview, Texas by Miller Maines.

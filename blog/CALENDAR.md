@@ -45,11 +45,11 @@ pre-emergent, insecticide or fungicide, or install or repair irrigation.
 
 | Plan Date | Slug | Working Title | Service Tag | Angle / Hook |
 |---|---|---|---|---|
-| 2027-01-02 | blog-retaining-wall-signs-east-texas | Signs a Retaining Wall Is Failing, and What a Rebuild Involves | Retaining Walls | How to spot leaning, bulging and drainage trouble in winter, why walls fail without drainage behind them, and when a repair becomes a rebuild |
 | 2027-01-09 | blog-mulch-refresh-winter-east-texas | Is Winter a Good Time to Refresh Mulch in East Texas? | Mulch Installation | Why a thin winter top-dress protects roots and beds, how deep to go, keeping mulch off trunks, and booking before the spring rush |
 | 2027-01-16 | blog-winter-pruning-shrubs-east-texas | Which Shrubs to Prune in January, and Which to Leave Alone | Tree & Shrub Care | Winter-dormant pruning for hollies, boxwoods and crepe myrtles vs spring bloomers that lose flowers if cut now; the timing rules and what never to top |
 | 2027-01-23 | blog-winter-tool-prep-east-texas | Get Your Beds and Edges Ready Before Spring Growth | Flower Bed Installation | Winter bed cleanup, edging and layout planning in the weeks before growth starts; what can be done in January and what waits for March |
 | 2027-01-30 | blog-sod-planning-east-texas | Plan Sod Now, Lay It When the Ground Warms: Bermuda and St. Augustine Timing | Sod Installation | Why sod gets booked in winter even though it goes down in spring, what site prep to do now, and how to tell if your soil and sun suit the grass you want |
+| 2027-02-06 | blog-flagstone-patio-planning-east-texas | What to Decide Before You Build a Flagstone Patio | Hardscaping | Size, drainage and slope, edge treatment, and why a winter design conversation beats a spring scramble; only real Yard Dog patio jobs as examples |
 
 ---
 
@@ -57,6 +57,7 @@ pre-emergent, insecticide or fungicide, or install or repair irrigation.
 
 | Ship Date | Filename | Title | Tag |
 |---|---|---|---|
+| 2027-01-02 | blog-retaining-wall-signs-east-texas.html | Signs a Retaining Wall Is Failing, and What a Rebuild Involves | Retaining Walls |
 | 2026-12-26 | blog-new-year-yard-checklist-east-texas.html | A January Yard Walk: What to Look For Before Spring | Landscaping |
 | 2026-12-19 | blog-christmas-lights-take-down-east-texas.html | When Do the Christmas Lights Come Down? What Happens After the Holiday | Christmas Lights |
 | 2026-12-12 | blog-landscape-design-preview-east-texas.html | Plan the Yard Before You Build It: What a Design Preview Shows | Landscaping |
